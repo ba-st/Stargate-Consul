@@ -40,14 +40,14 @@ BaselineOfStargateConsul >> setUpDependencies: spec [
     project: 'Stargate-Tools' copyFrom: 'Stargate' with: [ spec loads: 'Tools' ].
 
   spec
-    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v8' ];
+    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v9' ];
     project: 'Launchpad-Deployment' copyFrom: 'Launchpad' with: [ spec loads: 'Deployment' ];
     project: 'Launchpad-SUnit'
     copyFrom: 'Launchpad'
     with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
   spec
-    baseline: 'Superluminal' with: [ spec repository: 'github://ba-st/Superluminal:v9' ];
+    baseline: 'Superluminal' with: [ spec repository: 'github://ba-st/Superluminal:v10' ];
     project: 'Superluminal-API-Client' copyFrom: 'Superluminal' with: [ spec loads: 'API Client' ];
     project: 'Superluminal-SUnit'
     copyFrom: 'Superluminal'
