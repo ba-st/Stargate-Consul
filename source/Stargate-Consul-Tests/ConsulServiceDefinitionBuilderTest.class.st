@@ -13,10 +13,11 @@ Class {
 
 { #category : 'private - asserting' }
 ConsulServiceDefinitionBuilderTest >> assertDefinition: aServiceDefinition jsonEquals: aJSONString [
+  "Read both as dictionaries, because the order of the keys is not relevant, and a NeoJSONObject considers it"
 
-	self
-		assert: ( NeoJSONObject fromString: ( NeoJSONWriter toString: aServiceDefinition ) )
-		equals: ( NeoJSONObject fromString: aJSONString )
+  self
+    assert: ( NeoJSONReader fromString: ( NeoJSONWriter toString: aServiceDefinition ) )
+    equals: ( NeoJSONReader fromString: aJSONString )
 ]
 
 { #category : 'private - asserting' }
